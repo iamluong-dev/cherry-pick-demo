@@ -14,7 +14,7 @@ Shop demo bán thiết bị văn phòng. Dữ liệu mẫu để trong bộ nh�
 | Mã | Sản phẩm | Giá (VND) |
 |----|----------|-----------|
 | 1 | Bàn phím cơ | 820000 |
-| 2 | Chuột không dây | 450000 |
+| 2 | Chuột không dây | 420000 |
 | 3 | Màn hình 24 inch | 2990000 |
 | 4 | Tai nghe bluetooth | 690000 |
 | 5 | Webcam Full HD | 1150000 |
@@ -23,7 +23,7 @@ Giá trên là giá niêm yết, chưa gồm khuyến mãi theo mùa.
 
 ## Khuyến mãi hiện tại
 
-Khách hàng mua từ 2 sản phẩm trở lên được giảm 7% tổng đơn.
+Khách hàng mua từ 2 sản phẩm trở lên được giảm 12% tổng đơn cho khách hàng thân thiết.
 Ưu đãi mùa đông: miễn phí giao hàng cho mọi đơn trong tháng 12.
 
 ## Chính sách giao hàng
