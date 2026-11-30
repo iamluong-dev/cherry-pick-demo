@@ -1,4 +1,4 @@
-# Cherry-pick Demo Shop
+# Cherry-pick Demo Shop — Bản A (chiến dịch mùa hè)
 
 Web bán hàng đơn giản viết bằng Java Spring Boot, dùng làm ví dụ thực hành Git:
 cherry-pick, merge và xử lý conflict ở nhiều mức độ.
@@ -13,7 +13,7 @@ Shop demo bán thiết bị văn phòng. Dữ liệu mẫu để trong bộ nh�
 
 | Mã | Sản phẩm | Giá (VND) |
 |----|----------|-----------|
-| 1 | Bàn phím cơ | 850000 |
+| 1 | Bàn phím cơ | 790000 |
 | 2 | Chuột không dây | 450000 |
 | 3 | Màn hình 24 inch | 3200000 |
 | 4 | Tai nghe bluetooth | 690000 |
@@ -23,8 +23,8 @@ Giá trên là giá niêm yết, chưa gồm khuyến mãi theo mùa.
 
 ## Khuyến mãi hiện tại
 
-Khách hàng mua từ 2 sản phẩm trở lên được giảm 5% tổng đơn.
-Khuyến mãi áp dụng cho mọi đơn hàng đặt qua website.
+Khách hàng mua từ 2 sản phẩm trở lên được giảm 10% tổng đơn.
+Thêm ưu đãi mùa hè: tặng kèm lót chuột cho đơn từ 1.000.000 VND.
 
 ## Chính sách giao hàng
 
@@ -47,3 +47,8 @@ mvn spring-boot:run
 ## Ghi chú
 
 Tài liệu này là bản gốc dùng chung cho các nhánh demo merge.
+
+## Phụ lục A — Lịch bán hàng mùa hè
+
+- Tháng 6: khai trương gian hàng mùa hè.
+- Tháng 7: tuần lễ giảm giá phụ kiện.

@@ -14,14 +14,14 @@ import java.util.Optional;
 public class OrderService {
 
     private final List<Product> products = List.of(
-            new Product(1, "Ban phim co", 850_000),
+            new Product(1, "Ban phim co", 790_000),
             new Product(2, "Chuot khong day", 450_000),
             new Product(3, "Man hinh 24 inch", 3_200_000)
     );
 
     private final Map<Long, Order> orders = Map.of(
             1L, new Order(1, "Nguyen Van A", List.of(
-                    new OrderItem("Ban phim co", 1, 850_000),
+                    new OrderItem("Ban phim co", 2, 790_000),
                     new OrderItem("Chuot khong day", 2, 450_000)
             )),
             2L, new Order(2, "Tran Thi B", List.of(
