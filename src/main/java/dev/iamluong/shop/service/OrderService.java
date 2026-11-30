@@ -16,7 +16,8 @@ public class OrderService {
     private final List<Product> products = List.of(
             new Product(1, "Ban phim co", 820_000),
             new Product(2, "Chuot khong day", 450_000),
-            new Product(3, "Man hinh 24 inch", 3_200_000)
+            new Product(3, "Man hinh 24 inch", 3_200_000),
+            new Product(4, "Ghe cong thai hoc", 2_500_000)
     );
 
     private final Map<Long, Order> orders = Map.of(
