@@ -1,4 +1,4 @@
-# Cherry-pick Demo Shop
+# Demo bán hàng — Phiên bản A (khuyến mãi mùa hè)
 
 Web bán hàng đơn giản viết bằng Java Spring Boot, dùng làm ví dụ thực hành
 `git cherry-pick`: tính năng in hoá đơn được làm trên nhánh
@@ -15,3 +15,7 @@ mvn spring-boot:run
 
 - `GET /products` — danh sách sản phẩm
 - `GET /orders/{id}` — chi tiết đơn hàng (ví dụ: `/orders/1`)
+
+## Ghi chú từ nhánh A
+
+Nhánh A thêm phần này ở cuối file — vùng này merge tự động, không conflict.
