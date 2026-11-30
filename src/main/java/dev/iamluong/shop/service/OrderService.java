@@ -14,7 +14,7 @@ import java.util.Optional;
 public class OrderService {
 
     private final List<Product> products = List.of(
-            new Product(1, "Ban phim co", 850_000),
+            new Product(1, "Ban phim co", 820_000),
             new Product(2, "Chuot khong day", 450_000),
             new Product(3, "Man hinh 24 inch", 3_200_000)
     );
@@ -31,6 +31,10 @@ public class OrderService {
 
     public List<Product> findAllProducts() {
         return products;
+    }
+
+    public int countProducts() {
+        return products.size();
     }
 
     public Optional<Order> findOrder(long id) {
