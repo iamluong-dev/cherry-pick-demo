@@ -1,4 +1,4 @@
-# Demo bán hàng — Phiên bản A (khuyến mãi mùa hè)
+# Demo bán hàng — Phiên bản B (khuyến mãi mùa đông)
 
 Web bán hàng đơn giản viết bằng Java Spring Boot, dùng làm ví dụ thực hành
 `git cherry-pick`: tính năng in hoá đơn được làm trên nhánh
