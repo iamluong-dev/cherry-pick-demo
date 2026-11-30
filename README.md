@@ -28,7 +28,7 @@ Khách hàng mua từ 2 sản phẩm trở lên được giảm 8% tổng đơn 
 
 ## Chính sách giao hàng
 
-- Nội thành: giao trong ngày, phí 20.000 VND.
+- Nội thành: giao trong ngày, phí 25.000 VND.
 - Ngoại thành: 2–3 ngày, phí 35.000 VND.
 - Đơn từ 2.000.000 VND: miễn phí giao hàng.
 
@@ -43,6 +43,7 @@ mvn spring-boot:run
 - `GET /products` — danh sách sản phẩm
 - `GET /orders/{id}` — chi tiết đơn hàng (ví dụ: `/orders/1`)
 - `GET /orders/{id}/invoice` — in hoá đơn của đơn hàng
+- `GET /shipping/{orderId}` — tính phí giao hàng của đơn hàng
 
 ## Ghi chú
 
