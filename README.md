@@ -43,6 +43,7 @@ mvn spring-boot:run
 - `GET /products` — danh sách sản phẩm
 - `GET /orders/{id}` — chi tiết đơn hàng (ví dụ: `/orders/1`)
 - `GET /orders/{id}/invoice` — in hoá đơn của đơn hàng
+- `GET /discount/{orderId}` — tính giảm giá tích điểm cho đơn hàng
 
 ## Ghi chú
 
