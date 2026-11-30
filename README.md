@@ -16,19 +16,19 @@ Shop demo bán thiết bị văn phòng. Dữ liệu mẫu để trong bộ nh�
 | 1 | Bàn phím cơ | 820000 |
 | 2 | Chuột không dây | 450000 |
 | 3 | Màn hình 24 inch | 2990000 |
-| 4 | Tai nghe bluetooth | 690000 |
+| 4 | Tai nghe bluetooth | 650000 |
 | 5 | Webcam Full HD | 1150000 |
 
 Giá trên là giá niêm yết, chưa gồm khuyến mãi theo mùa.
 
 ## Khuyến mãi hiện tại
 
-Khách hàng mua từ 2 sản phẩm trở lên được giảm 7% tổng đơn.
-Ưu đãi mùa đông: miễn phí giao hàng cho mọi đơn trong tháng 12.
+Khách hàng mua từ 2 sản phẩm trở lên được giảm 8% tổng đơn dịp tri ân cuối năm.
+Ưu đãi mùa đông: miễn phí giao hàng cho đơn từ 500.000 VND trong tháng 12.
 
 ## Chính sách giao hàng
 
-- Nội thành: giao trong ngày, phí 20.000 VND.
+- Nội thành: giao trong ngày, phí 25.000 VND.
 - Ngoại thành: 2–3 ngày, phí 35.000 VND.
 - Đơn từ 2.000.000 VND: miễn phí giao hàng.
 
@@ -44,6 +44,7 @@ mvn spring-boot:run
 - `GET /orders/{id}` — chi tiết đơn hàng (ví dụ: `/orders/1`)
 - `GET /orders/{id}/invoice` — in hoá đơn của đơn hàng
 - `GET /discount/{orderId}` — tính giảm giá tích điểm cho đơn hàng
+- `GET /shipping/{orderId}` — tính phí giao hàng của đơn hàng
 
 ## Ghi chú
 
