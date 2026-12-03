@@ -17,6 +17,3 @@ target/
 *.log
 
 # dong bo hai chieu qua goc chung (commit tao phia repo 2)
-
-# README la mo ta rieng cua tung repo - khong track, khong dong bo qua lai
-README.md
