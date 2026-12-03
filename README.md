@@ -53,3 +53,5 @@ Tài liệu này là bản gốc dùng chung cho các nhánh demo merge.
 
 - Tháng 12: mở bán đợt Giáng sinh.
 - Tháng 1: xả kho đầu năm.
+
+Dong demo bo sung: README nay chi thuoc repo A, khong nam trong pham vi dong bo.
