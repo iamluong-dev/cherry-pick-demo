@@ -1,4 +1,4 @@
-name: CI
+name: CI repo A - ban demo merge ca nhanh
 on:
   pull_request:
   push:
