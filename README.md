@@ -55,3 +55,5 @@ Tài liệu này là bản gốc dùng chung cho các nhánh demo merge.
 - Tháng 1: xả kho đầu năm.
 
 Dong demo bo sung: README nay chi thuoc repo A, khong nam trong pham vi dong bo.
+
+Dong demo merge ca nhanh: README cua nhanh feature, khong vao base.
