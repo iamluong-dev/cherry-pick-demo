@@ -7,4 +7,4 @@ Noi dung A da sua boi PR A.
 Khong ai sua phan nay.
 
 ## Phan B
-Noi dung goc B.
+Noi dung B da sua boi PR B.
